@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore By Age — Learn Kids</title>
+    <meta name="description"
+        content="Age-by-age learning tips, development notes, and playful screen-free activities for kids aged 1–2, 2–4, 5–7, 7–9, and 10+ years.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./css/media.css">
+    <link rel="stylesheet" href="./css/info.css">
+    <link rel="stylesheet" href="./css/pages.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <header class="navbar-section">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-main">
+                    <div class="phone-heading">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true">
+                            <path
+                                d="M12 2L4 5.5V11.2C4 16.4 7.4 21.1 12 22.5C16.6 21.1 20 16.4 20 11.2V5.5L12 2ZM10.6 16.6L6.8 12.8L8.2 11.4L10.6 13.8L15.8 8.6L17.2 10L10.6 16.6Z"
+                                fill="white" />
+                        </svg>
+                        <a href="./contact.html">Kid-Safe &amp; Ad-Free Guide</a>
+                    </div>
+                    <div class="free-shoping">
+                        <p>Fun Facts, Play Guides &amp; Learning Tips for Ages 1–10+</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header-btm">
+            <div class="container">
+                <div class="navbar-main">
+                    <div class="navbar-logo">
+                        <a href="./index.html" aria-label="Learn Kids Home">
+                            <img src="./images/kids-learn-logo.svg" alt="Learn Kids Logo">
+                        </a>
+                    </div>
+                    <div class="nav-links-main">
+                        <ul class="nav-links">
+                            <li class="links"><a href="./index.html">Home</a></li>
+                            <li class="links"><a href="./by-age.html" class="active">By Age</a></li>
+                            <li class="links"><a href="./about.html">About</a></li>
+                            <li class="links"><a href="./play-ideas.html">Play Ideas</a></li>
+                            <li class="links"><a href="./topics.html">Topics</a></li>
+                            <li class="links"><a href="./gallery.html">Gallery</a></li>
+                        </ul>
+                        <div class="btn-list-main">
+                            <div class="search-btn btn-list">
+                                <button type="button" id="open-search-btn" aria-label="Search Topics"
+                                    data-label="Search">
+                                    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <circle cx="11" cy="11" r="7"></circle>
+                                        <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="btn-list">
+                                <a href="./guides.html" aria-label="Learning Guides" data-label="Guides">
+                                    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v17H4.5A2.5 2.5 0 0 0 2 22V5.5z"></path>
+                                        <path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v17h7.5a2.5 2.5 0 0 1 2.5 2V5.5z"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                            <div class="btn-list">
+                                <a href="./contact.html" aria-label="FAQ and Safety" data-label="FAQ &amp; Safety">
+                                    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path
+                                            d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                                        </path>
+                                        <path d="M9.6 9.4a2.4 2.4 0 0 1 4.6.8c0 1.6-2.2 2-2.2 3.2"></path>
+                                        <line x1="12" y1="16.5" x2="12.01" y2="16.5"></line>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation menu"
+                            aria-expanded="false">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-hero-section">
+        <div class="max-container plane">
+            <div class="container">
+                <div class="page-hero-main">
+                    <nav class="breadcrumb-list" aria-label="Breadcrumb">
+                        <a href="./index.html">Home</a>
+                        <span>/</span>
+                        <span>By Age</span>
+                    </nav>
+                    <h1 class="title-h1">Explore Info <strong>By Age</strong></h1>
+                    <p>Every child grows at their own wonderful pace. Jump to any age group below for playful tips,
+                        everyday milestones, and simple screen-free activities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sub-section">
+        <div class="container">
+            <div class="shop-cloud-top cloud-img" aria-hidden="true"></div>
+
+            <div class="quick-jump-bar" aria-label="Jump to age group">
+                <a href="#ages-1-2" class="quick-jump-link">1–2 Years</a>
+                <a href="#ages-2-4" class="quick-jump-link">2–4 Years</a>
+                <a href="#ages-5-7" class="quick-jump-link">5–7 Years</a>
+                <a href="#ages-7-9" class="quick-jump-link">7–9 Years</a>
+                <a href="#ages-10-plus" class="quick-jump-link">10+ Years</a>
+            </div>
+
+            <div class="age-detail-list">
+                <article class="age-detail-card tint-pink" id="ages-1-2">
+                    <div class="age-detail-media">
+                        <img src="./images/shop toys 1.webp" alt="Illustration for ages 1 to 2 years">
+                        <h3 class="big-h3">1–2</h3>
+                        <h4 class="big-h4">Years</h4>
+                    </div>
+                    <div class="age-detail-content">
+                        <span class="info-card-badge">First Words &amp; Senses</span>
+                        <h2 class="small-h2">Toddlers &amp; <strong>Early Explorers</strong></h2>
+                        <p>Between ages 1 and 2, toddlers learn by touching safe textures, stacking chunky pieces,
+                            copying sounds, and listening to warm familiar voices.</p>
+                        <ul class="info-bullet-list">
+                            <li>Choose large, soft, or chunky toys that cannot fit into a toddler’s mouth.</li>
+                            <li>Name colors, body parts, and everyday objects aloud during play and walks.</li>
+                            <li>Enjoy short board books with rhyming lines, flaps, and bright simple pictures.</li>
+                        </ul>
+                        <div class="activity-callout">
+                            <strong>Try This Activity</strong>
+                            <p>Place three safe household items—like a wooden spoon, a soft sock, and a plastic cup—in
+                                a basket and take turns naming how each one feels.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="age-detail-card tint-green" id="ages-2-4">
+                    <div class="age-detail-media">
+                        <img src="./images/img2.webp" alt="Illustration for ages 2 to 4 years">
+                        <h3 class="big-h3">2–4</h3>
+                        <h4 class="big-h4">Years</h4>
+                    </div>
+                    <div class="age-detail-content">
+                        <span class="info-card-badge">Colors, Shapes &amp; Play</span>
+                        <h2 class="small-h2">Preschool <strong>Imagination</strong></h2>
+                        <p>Preschoolers love sorting, building pretend worlds, singing movement songs, and asking
+                            endless “why?” questions as speech and confidence bloom.</p>
+                        <ul class="info-bullet-list">
+                            <li>Sort blocks, buttons (supervised), or clean socks by color, size, or shape.</li>
+                            <li>Encourage pretend play like running a cozy café, visiting a vet, or driving a train.</li>
+                            <li>Clapping songs and stepping games grow balance, rhythm, and listening focus.</li>
+                        </ul>
+                        <div class="activity-callout">
+                            <strong>Try This Activity</strong>
+                            <p>Go on a mini color hunt in one room—find one red, one blue, and one yellow object in
+                                under two minutes!</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="age-detail-card tint-teal" id="ages-5-7">
+                    <div class="age-detail-media">
+                        <img src="./images/5 7 yeRS.webp" alt="Illustration for ages 5 to 7 years">
+                        <h3 class="big-h3">5–7</h3>
+                        <h4 class="big-h4">Years</h4>
+                    </div>
+                    <div class="age-detail-content">
+                        <span class="info-card-badge">Reading &amp; Curiosity</span>
+                        <h2 class="small-h2">Early <strong>Readers &amp; Makers</strong></h2>
+                        <p>Kids aged 5 to 7 start connecting sounds to words, counting forward and backward, noticing
+                            simple patterns in nature, and playing games with rules.</p>
+                        <ul class="info-bullet-list">
+                            <li>Read together daily and pause to ask, “What do you think happens next?”</li>
+                            <li>Draw treasure maps of a bedroom, park, or favorite storybook island.</li>
+                            <li>Practice turn-taking, kindness, and calm breathing during simple board games.</li>
+                        </ul>
+                        <div class="activity-callout">
+                            <strong>Try This Activity</strong>
+                            <p>Pick three random toys and invent a silly three-sentence story starring all three
+                                characters together.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="age-detail-card" id="ages-7-9">
+                    <div class="age-detail-media">
+                        <img src="./images/7 years.webp" alt="Illustration for ages 7 to 9 years">
+                        <h3 class="big-h3">7–9</h3>
+                        <h4 class="big-h4">Years</h4>
+                    </div>
+                    <div class="age-detail-content">
+                        <span class="info-card-badge">Science &amp; Teamwork</span>
+                        <h2 class="small-h2">Curious <strong>Problem Solvers</strong></h2>
+                        <p>Children aged 7 to 9 love testing ideas, solving tricky riddles, learning real facts about
+                            animals and space, and collaborating on bigger builds.</p>
+                        <ul class="info-bullet-list">
+                            <li>Watch clouds, track daily weather, or sketch leaves and bugs in a nature notebook.</li>
+                            <li>Try hands-on engineering challenges with folded paper, blocks, or recycled boxes.</li>
+                            <li>Treat mistakes as helpful clues that show what to adjust next time.</li>
+                        </ul>
+                        <div class="activity-callout">
+                            <strong>Try This Activity</strong>
+                            <p>Build the tallest freestanding tower you can using only 10 sheets of folded paper and no
+                                tape or glue!</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="age-detail-card tint-pink" id="ages-10-plus">
+                    <div class="age-detail-media">
+                        <img src="./images/10 years.webp" alt="Illustration for ages 10 and up">
+                        <h3 class="big-h3">10+</h3>
+                        <h4 class="big-h4">Years</h4>
+                    </div>
+                    <div class="age-detail-content">
+                        <span class="info-card-badge">Projects &amp; Big Ideas</span>
+                        <h2 class="small-h2">Independent <strong>Creators</strong></h2>
+                        <p>Older kids are ready to plan multi-step hobbies, research fascinating questions, write
+                            stories or comics, and mentor younger siblings.</p>
+                        <ul class="info-bullet-list">
+                            <li>Keep a personal sketch or idea journal for stories, inventions, and book lists.</li>
+                            <li>Explore beginner cooking (supervised), logic puzzles, origami, or photography.</li>
+                            <li>Practice breaking a big goal into small, fun steps over a week.</li>
+                        </ul>
+                        <div class="activity-callout">
+                            <strong>Try This Activity</strong>
+                            <p>Design one original character and draw a 4-panel comic strip about solving an everyday
+                                mystery.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="sub-section" style="padding-top: 0;">
+        <div class="container">
+            <div class="sub-cta-box">
+                <div class="cmn-text-heading-para">
+                    <h2 class="title-h2">Want More <strong>Play Ideas?</strong></h2>
+                    <p>Check out our screen-free games, storytelling starters, and hands-on building activities.</p>
+                </div>
+                <div class="page-hero-actions">
+                    <a href="./play-ideas.html" class="btn">See Play Ideas</a>
+                    <a href="./topics.html" class="btn btn-secondary-violet">Fun Facts</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section">
+        <div class="about-cloud cloud-img" aria-hidden="true"></div>
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-top">
+                    <div class="footer-left">
+                        <div class="footer-logo-text-social">
+                            <div class="footer-logo">
+                                <a href="./index.html" aria-label="Learn Kids Home">
+                                    <img src="./images/kids-learn-logo-footer.svg" alt="Learn Kids Logo">
+                                </a>
+                            </div>
+                            <div class="text-social-links">
+                                <div class="text-para">
+                                    <p>A calm, static information website helping kids aged 1–10+ learn through play,
+                                        curiosity, and healthy daily habits.</p>
+                                </div>
+                                <div class="social-links-main">
+                                    <div class="social-links">
+                                        <a href="./index.html" aria-label="Home">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                                <path d="M12 3L3 10.5H6V20H10.5V14H13.5V20H18V10.5H21L12 3Z"
+                                                    fill="#7754F6" />
+                                            </svg>
+                                        </a>
+                                    </div>
+                                    <div class="social-links">
+                                        <a href="./by-age.html" aria-label="Explore by age">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                                <path
+                                                    d="M12 12C14.21 12 16 10.21 16 8C16 5.79 14.21 4 12 4C9.79 4 8 5.79 8 8C8 10.21 9.79 12 12 12ZM12 14C9.33 14 4 15.34 4 18V20H20V18C20 15.34 14.67 14 12 14Z"
+                                                    fill="#7754F6" />
+                                            </svg>
+                                        </a>
+                                    </div>
+                                    <div class="social-links">
+                                        <a href="./topics.html" aria-label="Fun facts and topics">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                                <path
+                                                    d="M9 21H15V19H9V21ZM12 2C8.13 2 5 5.13 5 9C5 11.38 6.19 13.47 8 14.74V17C8 17.55 8.45 18 9 18H15C15.55 18 16 17.55 16 17V14.74C17.81 13.47 19 11.38 19 9C19 5.13 15.87 2 12 2Z"
+                                                    fill="#7754F6" />
+                                            </svg>
+                                        </a>
+                                    </div>
+                                    <div class="social-links">
+                                        <a href="./contact.html" aria-label="Contact and safety">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                                <path
+                                                    d="M12 2L4 5.5V11.2C4 16.4 7.4 21.1 12 22.5C16.6 21.1 20 16.4 20 11.2V5.5L12 2Z"
+                                                    fill="#7754F6" />
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-right">
+                        <div class="company-customer-useful">
+                            <div class="company-customer">
+                                <div class="company links-main">
+                                    <div class="company-heading">
+                                        <h4 class="title-h4">Explore</h4>
+                                    </div>
+                                    <ul class="links">
+                                        <li><a href="./index.html">Home</a></li>
+                                        <li><a href="./by-age.html">Age Guides (1–10+)</a></li>
+                                        <li><a href="./about.html">About Learn Kids</a></li>
+                                        <li><a href="./play-ideas.html">Play &amp; Learn Ideas</a></li>
+                                        <li><a href="./gallery.html">Learning In Action</a></li>
+                                    </ul>
+                                </div>
+                                <div class="customer links-main">
+                                    <div class="customer-heading">
+                                        <h4 class="title-h4">Topics</h4>
+                                    </div>
+                                    <ul class="links">
+                                        <li><a href="./topics.html">All Fun Topics</a></li>
+                                        <li><a href="./topics.html#science-tab">Nature &amp; Science</a></li>
+                                        <li><a href="./topics.html#habits-tab">Habits &amp; Skills</a></li>
+                                        <li><a href="./guides.html">Learning Guides</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="useful-links links-main">
+                                <div class="useful-heading">
+                                    <h4 class="title-h4">For Grown-Ups</h4>
+                                </div>
+                                <ul class="links">
+                                    <li><a href="./guides.html#safety">Parent &amp; Safety Guide</a></li>
+                                    <li><a href="./guides.html#daily-tips">Daily Quick Tips</a></li>
+                                    <li><a href="./contact.html">FAQ &amp; Contact</a></li>
+                                    <li><a href="./contact.html#privacy">Kid-Safe Privacy Note</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-btm">
+                    <div class="copyright">
+                        <p>© 2026 Learn Kids. Static Educational Information Website.</p>
+                    </div>
+                    <div class="privacy-terms">
+                        <div class="privacy">
+                            <p>Kid-Safe &amp; Ad-Free</p>
+                        </div>
+                        <div class="terms-and-condition">
+                            <button type="button" data-modal-id="privacy-note">Privacy Note</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Static Info Detail Modal -->
+    <div class="info-modal" id="info-modal" aria-hidden="true" role="dialog" aria-modal="true"
+        aria-labelledby="info-modal-title">
+        <div class="info-modal-backdrop" data-close-modal="true"></div>
+        <div class="info-modal-dialog" role="document">
+            <button type="button" class="info-close-btn" data-close-modal="true"
+                aria-label="Close popup">&times;</button>
+            <div class="info-modal-header">
+                <div class="info-modal-thumb" id="info-modal-thumb-wrap">
+                    <img id="info-modal-img" src="./images/toy.webp" alt="">
+                </div>
+                <div>
+                    <span class="info-modal-kicker" id="info-modal-kicker"></span>
+                    <h3 class="info-modal-title" id="info-modal-title"></h3>
+                </div>
+            </div>
+            <div class="info-modal-body">
+                <p id="info-modal-summary"></p>
+                <ul class="info-modal-points" id="info-modal-points"></ul>
+                <div class="info-modal-tip" id="info-modal-tip-box">
+                    <strong id="info-modal-tip-label">Try This Activity</strong>
+                    <span id="info-modal-tip"></span>
+                </div>
+                <button type="button" class="btn" data-close-modal="true">Got It!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Static Topic Search Modal -->
+    <div class="info-modal" id="search-modal" aria-hidden="true" role="dialog" aria-modal="true"
+        aria-labelledby="search-modal-title">
+        <div class="info-modal-backdrop" data-close-search="true"></div>
+        <div class="info-modal-dialog" role="document">
+            <button type="button" class="info-close-btn" data-close-search="true"
+                aria-label="Close search">&times;</button>
+            <span class="info-modal-kicker">Explore Learn Kids</span>
+            <h3 class="info-modal-title" id="search-modal-title">Search Topics &amp; Guides</h3>
+            <div class="search-input-wrap">
+                <svg width="20" height="20" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true">
+                    <path
+                        d="M7.89894 15.5191C5.76436 15.5191 3.95665 14.7787 2.47582 13.2981C0.995195 11.8173 0.254883 10.0096 0.254883 7.875C0.254883 5.74041 0.995195 3.93271 2.47582 2.45187C3.95665 0.971247 5.76436 0.230934 7.89894 0.230934C10.0335 0.230934 11.8412 0.971247 13.3221 2.45187C14.8027 3.93271 15.543 5.74041 15.543 7.875C15.543 8.7677 15.3932 9.62031 15.0936 10.4328C14.7938 11.2453 14.3939 11.952 13.8939 12.5528L21.0864 19.7453C21.2596 19.9182 21.3481 20.1357 21.3521 20.3978C21.356 20.6599 21.2675 20.8815 21.0864 21.0625C20.9054 21.2435 20.6858 21.3341 20.4277 21.3341C20.1698 21.3341 19.9503 21.2435 19.7693 21.0625L12.5768 13.87C11.9518 14.386 11.233 14.7899 10.4205 15.0816C9.60801 15.3732 8.76749 15.5191 7.89894 15.5191ZM7.89894 13.6444C9.50957 13.6444 10.8737 13.0854 11.9914 11.9675C13.1094 10.8498 13.6683 9.48562 13.6683 7.875C13.6683 6.26437 13.1094 4.9002 11.9914 3.7825C10.8737 2.66458 9.50957 2.10562 7.89894 2.10562C6.28832 2.10562 4.92415 2.66458 3.80645 3.7825C2.68853 4.9002 2.12957 6.26437 2.12957 7.875C2.12957 9.48562 2.68853 10.8498 3.80645 11.9675C4.92415 13.0854 6.28832 13.6444 7.89894 13.6444Z"
+                        fill="#7754F6" />
+                </svg>
+                <input type="search" id="topic-search-input" placeholder="Try: panda, dinosaur, sleep, shapes, ages..."
+                    aria-label="Search learning topics">
+            </div>
+            <div class="search-results-list" id="search-results-list"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/custom.js"></script>
+    <script src="./js/tabin.js"></script>
+    <script src="./js/noscroll.js"></script>
+    <script src="./js/info.js"></script>
+</body>
+
+</html>

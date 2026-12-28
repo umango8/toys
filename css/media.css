@@ -1,0 +1,1064 @@
+@media screen and (max-width: 1700px) {
+  .hand-img::before {
+    top: -147px;
+  }
+  .hand-img::after {
+    bottom: -68px;
+  }
+}
+@media screen and (max-width: 1600px) {
+  .hand-img::before {
+    top: -193px;
+    height: 204px;
+    width: 159px;
+  }
+
+  .hand-img::after {
+    bottom: -101px;
+    height: 194px;
+    width: 185px;
+  }
+
+  .footer-top::before {
+    height: 90px;
+    width: 12.459%;
+    right: -29.5px;
+  }
+  section.get-in-touch-section .hand-img:before {
+    top: -81px;
+  }
+}
+@media screen and (max-width: 1440px) {
+  .hero-img-main {
+    width: 54.181%;
+    position: relative;
+    display: flex;
+  }
+  .header-btm:after {
+    bottom: -7px;
+  }
+  .footer-main {
+    overflow: hidden;
+  }
+  section.get-in-touch-section .hand-img:before {
+    top: -120px;
+  }
+  .get-in-touch-main .cmn-text-img-main {
+    gap: 60px;
+    justify-content: unset;
+    flex: 1;
+  }
+  .get-in-touch-img {
+    width: 60.292%;
+  }
+  .footer-top::before {
+    width: 13.459%;
+  }
+
+  .footer-main {
+    overflow: hidden;
+  }
+
+  .footer-btm:after {
+    left: -59px;
+    background-repeat: repeat;
+    width: 105%;
+  }
+
+  .footer-top:after {
+    left: 305px;
+  }
+  .footer-btm:before {
+    height: 167px;
+    width: 34.64%;
+    left: 438px;
+  }
+
+  .cmn-text-img-main {
+    gap: 60px;
+  }
+  .popular-btm {
+    gap: 40px;
+  }
+}
+@media screen and (max-width: 1300px) {
+  h2.title-h2 {
+    font-size: 5.6rem;
+  }
+
+  h3.big-h3 {
+    font-size: 3.6rem;
+  }
+
+  h4.big-h4 {
+    font-size: 3rem;
+  }
+
+  h3.title-h3 {
+    font-size: 2.2rem;
+  }
+  .header-btm {
+    padding: 0;
+    padding-top: 11px;
+  }
+
+  h4.title-h4 {
+    font-size: 2rem;
+  }
+
+  .small-h2 {
+    font-size: 4.6rem;
+  }
+  .hero-img-main {
+    width: 50.181%;
+  }
+  .all-toys {
+    gap: 36px;
+  }
+  .header-btm:after {
+    bottom: -12px;
+  }
+  .all-toys .arrival-box {
+    height: auto;
+    width: calc((100% - 108px) / 4);
+  }
+  .navbar-logo {
+    width: 17.973%;
+  }
+
+  .baby-playing-img {
+    width: 100%;
+  }
+  h1,
+  .title-h1 {
+    font-size: 7.6rem;
+  }
+  .hero-content {
+    gap: 24px;
+  }
+  .footer-right {
+    justify-content: flex-start;
+  }
+  .company-customer-useful {
+    width: 88.592%;
+  }
+  .footer-btm:after {
+    left: -107px;
+  }
+  .footer-top:after {
+    left: 250px;
+  }
+  .footer-btm:before {
+    left: 397px;
+  }
+  .footer-top::before {
+    height: 89px;
+    width: 16.459%;
+    right: -29.5px;
+    z-index: 1;
+    bottom: 15px;
+  }
+  .hero-banner-section {
+    padding: 29px 0px 110px;
+  }
+  section.shop-toys {
+    position: relative;
+    padding: 40px 0px 123px;
+  }
+  .shop-cloud-top {
+    top: -100px;
+    left: 0;
+  }
+}
+@media screen and (max-width: 1200px) {
+  h1,
+  .title-h1 {
+    font-size: 6.8rem;
+  }
+  h2.title-h2 {
+    font-size: 5.2rem;
+  }
+
+  h3.big-h3 {
+    font-size: 3.2rem;
+  }
+
+  h4.big-h4 {
+    font-size: 2.6rem;
+  }
+
+  .hand-img::before {
+    height: 161px;
+    width: 128px;
+  }
+
+  .hand-img::after {
+    bottom: -101px;
+    height: 151px;
+    width: 140px;
+  }
+  ul.nav-links {
+    gap: 32px;
+  }
+
+  .rocket:after {
+    width: 17%;
+    height: 151px;
+    top: -108px;
+    right: 30px;
+  }
+  .shop-cloud-top {
+    top: -88px;
+    left: 0;
+  }
+  .hero-content {
+    gap: 16px;
+  }
+  .cmn-text-img-main {
+    gap: 50px;
+  }
+  h2.small-h2 {
+    font-size: 4.2rem;
+  }
+
+  .offer-main .cmn-text-content-main {
+    padding: 24px 0px 0px 24px;
+  }
+
+  .cmn-text-content-main {
+    gap: 24px;
+  }
+
+  .offer-img-btm.for-girls {
+    width: 52.373%;
+  }
+
+  .offer-img-btm.for-boys {
+    width: 61.14%;
+  }
+
+  .offer-img {
+    width: 53.724%;
+    margin-top: 0;
+    align-self: end;
+  }
+
+  .offer-img {
+    width: 53.724%;
+    margin-top: 0;
+    align-self: end;
+  }
+
+  .offer-items-top .offer-items-box {
+    gap: 30px;
+  }
+
+  .all-0ffer-main {
+    gap: 26px;
+  }
+
+  .offer-items-btm {
+    gap: 26px;
+  }
+  .all-toys {
+    gap: 30px;
+  }
+  .all-toys .arrival-box {
+    width: calc((100% - 90px) / 4);
+  }
+  .gap-sixty {
+    gap: 40px;
+  }
+  footer.footer-section {
+    padding: 150px 0px 0px 0px;
+  }
+  .company-customer {
+    gap: 30px;
+  }
+  .company-customer-useful {
+    width: 97%;
+    gap: 30px;
+    justify-content: unset;
+  }
+  .arrival-box {
+    padding: 16px;
+  }
+  .footer-btm:after {
+    width: 150%;
+    left: -270px;
+    top: unset;
+    bottom: 103px;
+  }
+  .footer-top::before {
+    height: 89px;
+    width: 17.459%;
+    right: 32.5px;
+    bottom: 10px;
+  }
+  .footer-btm:before {
+    left: 384px;
+    height: 135px;
+    width: 27.64%;
+  }
+  .footer-top:after {
+    left: 93px;
+    height: 104px;
+    overflow: hidden;
+  }
+}
+@media screen and (max-width: 1024px) {
+  h1,
+  .title-h1 {
+    font-size: 6.1rem;
+  }
+  .arrival-btn {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  .cmn-text-img-main {
+    gap: 40px;
+  }
+  .hamburger {
+    display: flex;
+  }
+  .nav-links {
+    position: fixed;
+    flex: unset;
+    top: 0;
+    width: 100%;
+    left: 0;
+    height: 100%;
+    /* overflow: hidden; */
+    overflow: auto;
+    padding: 100px;
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transform: translateX(+100%);
+
+    transition: all 0.6s ease-in-out;
+    z-index: -1;
+  }
+  .btn-list-main {
+    margin-left: auto;
+  }
+  .nav-links.active {
+    transform: translateX(0);
+  }
+  .btn-list-main {
+    width: 20.553%;
+  }
+  h2.title-h2 {
+    font-size: 4.8rem;
+  }
+
+  h3.big-h3 {
+    font-size: 2.8rem;
+  }
+
+  h4.big-h4 {
+    font-size: 2.2rem;
+  }
+
+  p,
+  li,
+  a {
+    font-size: 16px;
+  }
+
+  h2.small-h2 {
+    font-size: 3.8rem;
+  }
+
+  h3.title-h3 {
+    font-size: 2rem;
+  }
+
+  h4.title-h4 {
+    font-size: 1.8rem;
+  }
+  .all-toys-btn {
+    padding: 4px 11px;
+  }
+  .all-toys .arrival-box {
+    width: calc((100% - 100px) / 3);
+  }
+  .container {
+    padding: 0px 30px;
+  }
+  .all-toys {
+    gap: 50px;
+  }
+  section.shop-toys {
+    position: relative;
+    padding: 50px 0px 90px;
+  }
+  .shop-cloud-top {
+    top: -60px;
+    left: 0;
+  }
+  .cmn-text-img-main {
+    flex-direction: column;
+  }
+  .hand-img::before {
+    top: -112px;
+  }
+  .rocket:after {
+    width: 20%;
+    right: 46px;
+  }
+  .about-img {
+    width: 51.15%;
+  }
+  .pad-both-one-eighty {
+    padding: 120px 0px;
+  }
+  .offer-items-btm .offer-items-box {
+    width: 100%;
+  }
+  .offer-img-btm.for-boys {
+    width: 48.14%;
+  }
+  .offer-items-btm {
+    flex-direction: column;
+  }
+  .offer-items-box {
+    min-height: 403px;
+  }
+  .offer-img-btm.for-girls {
+    width: 46.373%;
+  }
+  .btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    gap: 6px;
+  }
+
+  .get-in-touch-main .cmn-text-content-main {
+    width: 100%;
+  }
+
+  .get-in-touch-main .cmn-text-img-main {
+    flex-direction: column-reverse;
+    gap: 40px;
+  }
+
+  .get-in-touch-img {
+    width: 51.292%;
+  }
+
+  section.get-in-touch-section .hand-img:before {
+    top: -57px;
+  }
+
+  .get-in-touch-main .cmn-text-img-main:after {
+    left: 684px;
+  }
+
+  .cmn-text-content-main {
+    gap: 22px;
+  }
+
+  section.about-us-section {
+    padding: 180px 0px 100px;
+  }
+  .footer-btm:after {
+    width: 127%;
+    left: unset;
+    top: unset;
+    bottom: 103px;
+    right: 0;
+  }
+  .footer-btm:before {
+    left: 403px;
+  }
+}
+@media screen and (max-width: 900px) {
+  .get-in-touch-main .cmn-text-img-main:after {
+    left: 554px;
+  }
+  h2.title-h2 {
+    font-size: 4.4rem;
+  }
+
+  h3.big-h3 {
+    font-size: 2.4rem;
+  }
+
+  h4.big-h4 {
+    font-size: 2rem;
+  }
+
+  .cmn-text-heading-para {
+    gap: 12px;
+  }
+
+  h2.small-h2 {
+    font-size: 3.4rem;
+  }
+  .all-toys-btn {
+    padding: 10px 20px;
+  }
+  .popular-top {
+    flex-direction: column;
+    gap: 14px;
+  }
+  .cmn-text-img-main {
+    gap: 30px;
+  }
+  .popular-top-btn {
+    gap: 50px;
+    width: 100%;
+    justify-content: space-evenly;
+    align-self: flex-start;
+  }
+.nav-links-main {
+    gap: 30px;
+}
+  .all-toys {
+    gap: 30px;
+  }
+  .arrival-btn {
+    width: 50px !important;
+    height: 50px !important;
+  }
+
+  .all-toys .arrival-box {
+    width: calc((100% - 60px) / 3);
+  }
+  .shop-toys-years-main {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  .pad-both-one-eighty {
+    padding: 80px 0px;
+  }
+
+  .gap-sixty {
+    gap: 30px;
+  }
+  .offer-img {
+    width: 52.724%;
+  }
+  .hand-img::after {
+    bottom: -79px;
+  }
+  h2.title-h2 {
+    font-size: 4.4rem;
+  }
+
+  h3.big-h3 {
+    font-size: 2.4rem;
+  }
+
+  h4.big-h4 {
+    font-size: 2rem;
+  }
+
+  .cmn-text-heading-para {
+    gap: 12px;
+  }
+
+  h2.small-h2 {
+    font-size: 3.4rem;
+  }
+  .hero-img-main {
+    width: 56.181%;
+  }
+  .hero-banner-section {
+    padding: 29px 0px 63px;
+  }
+  .hero-main {
+    flex-direction: column;
+  }
+  .popular-top {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .popular-top-btn {
+    gap: 50px;
+    width: 100%;
+    justify-content: space-evenly;
+    align-self: flex-start;
+  }
+
+  .all-toys {
+    gap: 30px;
+  }
+
+  .all-toys .arrival-box {
+    width: calc((100% - 60px) / 3);
+  }
+
+  .pad-both-one-eighty {
+    padding: 60px 0px;
+  }
+  .arrival-box {
+    padding: 14px;
+  }
+
+  .gap-sixty {
+    gap: 30px;
+  }
+
+  ul.links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .footer-top {
+    flex-direction: column;
+    align-items: start;
+    gap: 30px;
+  }
+  .company-customer {
+    gap: 30px;
+    justify-content: unset;
+  }
+  .footer-logo {
+    width: 26.566%;
+  }
+
+  .footer-left {
+    width: 100%;
+  }
+
+  .footer-right {
+    width: 100%;
+  }
+
+  .footer-btm {
+    flex-direction: column;
+  }
+
+  .footer-btm:after {
+    width: 77%;
+    top: 6px;
+    left: -92px;
+  }
+
+  .footer-top:after {
+    left: 243px;
+  }
+
+  .footer-btm:before {
+    width: 42%;
+    height: 138px;
+    right: 0;
+    left: unset;
+  }
+
+  .footer-top::before {
+    content: unset;
+  }
+  .all-0ffer-main {
+    gap: 24px;
+  }
+  footer.footer-section {
+    padding: 80px 0px 0px 0px;
+  }
+  section.shop-toys {
+    position: relative;
+    padding: 50px 0px 50px;
+  }
+  section.about-us-section {
+    padding: 120px 0px 100px;
+  }
+  .hand-img::before {
+    top: -79px;
+  }
+  .rocket:after {
+    width: 22%;
+    right: 53px;
+  }
+  .offer-items-top .offer-items-box {
+    gap: 0px;
+  }
+  .get-in-touch-main .cmn-text-img-main {
+    gap: 30px;
+  }
+  .hand-img::after {
+    bottom: -65px;
+  }
+  .company-customer-useful {
+    width: 76%;
+    gap: 50px;
+    justify-content: unset;
+  }
+  .footer-btm {
+    padding-bottom: 16px;
+  }
+  .shop-toys-yeard {
+    width: 16.681%;
+    gap: 12px;
+  }
+  .hand-img::before {
+    height: 126px;
+    width: 100px;
+  }
+  .hand-img::after {
+    bottom: -30px;
+    height: 129px;
+    width: 114px;
+  }
+  .offer-items-btm {
+    gap: 16px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .container {
+    padding: 0px 20px;
+  }
+  h1,
+  .title-h1 {
+    font-size: 5.6rem;
+  }
+  .hero-img-main {
+    width: 70.181%;
+  }
+  h2.title-h2 {
+    font-size: 4rem;
+  }
+  h3.big-h3 {
+    font-size: 2.2rem;
+  }
+  h4.big-h4 {
+    font-size: 1.8rem;
+  }
+
+  .get-in-touch-main .cmn-text-img-main:after {
+    content: unset;
+  }
+  .rocket:after {
+    content: unset;
+  }
+  .gap-sixty {
+    gap: 24px;
+  }
+  .all-toys .arrival-box {
+    width: calc((100% - 40px) / 2);
+  }
+  .all-toys {
+    gap: 40px;
+  }
+  .about-img {
+    width: 67.15%;
+  }
+  .cmn-text-img-main {
+    gap: 24px;
+  }
+  .cmn-text-content-main {
+    gap: 18px;
+  }
+  .all-0ffer-main {
+    gap: 18px;
+  }
+  .offer-items-box {
+    flex-direction: column;
+  }
+  .offer-img-btm.for-boys {
+    width: 60.14%;
+    margin-top: -61px;
+  }
+  .offer-img {
+    width: 67.724%;
+    margin-top: -126px;
+  }
+  .offer-img-btm.for-girls {
+    width: 54.373%;
+    margin-top: -30px;
+  }
+  .get-in-touch-img {
+    width: 72.292%;
+  }
+  .company-customer-useful {
+    width: 100%;
+  }
+  .footer-btm:before {
+    width: 30%;
+  }
+  .footer-top:after {
+    left: 206px;
+  }
+  .footer-logo {
+    width: 34.566%;
+  }
+  .footer-logo-text-social {
+    gap: 12px;
+  }
+  .shop-toys-yeard {
+    width: 21.681%;
+  }
+.btn-list-main {
+    width: 28.553%;
+}
+.nav-links-main {
+    gap: 18px;
+}
+.header-top p, .header-top a , .header-top li ,.header-top .title-h4 {
+ font-size: 14px;
+}
+}
+@media screen and (max-width: 600px) {
+  h1,
+  .title-h1 {
+    font-size: 5.2rem;
+  }
+  h2.title-h2 {
+    font-size: 3.6rem;
+  }
+  h3.big-h3 {
+    font-size: 2rem;
+  }
+  h4.big-h4 {
+    font-size: 1.6rem;
+  }
+  h4.title-h4 {
+    font-size: 1.6rem;
+  }
+  h2.small-h2 {
+    font-size: 3.2rem;
+  }
+  h3.title-h3 {
+    font-size: 1.8rem;
+  }
+  section.shop-toys {
+    position: relative;
+    padding: 50px 0px 40px;
+  }
+  .all-toys-btn {
+    padding: 7px 15px;
+  }
+  .hero-img-main {
+    width: 90.181%;
+  }
+  .hand-img::before {
+    height: 91px;
+    width: 72px;
+  }
+  .arrival-btn {
+    width: 40px !important;
+    height: 40px !important;
+  }
+  .arrival-btn svg {
+    width: 20px !important;
+    height: 19px !important;
+  }
+  .shop-toys-yeard {
+    width: 29.681%;
+  }
+  .hand-img::after {
+    height: 96px;
+    width: 93px;
+  }
+
+  .pad-both-one-eighty {
+    padding: 40px 0px;
+  }
+  .get-in-touch-img {
+    width: 90.292%;
+  }
+  .about-img {
+    width: 90.15%;
+  }
+  .cmn-text-para {
+    gap: 6px;
+  }
+  .offer-main .cmn-text-content-main {
+    padding: 16px 5px 5px 16px;
+  }
+  .popular-top-btn {
+    gap: 30px;
+  }
+  .all-toys {
+    gap: 24px;
+  }
+  .all-toys .arrival-box {
+    width: calc((100% - 24px) / 2);
+  }
+  .popular-btm {
+    gap: 30px;
+  }
+  .get-in-touch-main .cmn-text-img-main {
+    gap: 24px;
+  }
+  .cmn-text-content-main {
+    gap: 12px;
+  }
+  section.get-in-touch-section .hand-img:before {
+    top: -19px;
+  }
+  .all-toys {
+    gap: 24px;
+  }
+  .all-toys .arrival-box {
+    width: calc((100% - 24px) / 2);
+  }
+  .company-customer-useful {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .company-customer {
+    width: 100%;
+  }
+  .all-toys {
+    gap: 24px;
+    row-gap: 16px;
+  }
+  .all-toys .arrival-box {
+    width: calc((100% - 24px) / 2);
+  }
+  .company-customer-useful {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .company-customer {
+    width: 100%;
+  }
+  .footer-btm:before {
+    content: unset;
+  }
+
+  .footer-top {
+    padding-bottom: 20px;
+  }
+
+  .footer-top:after {
+    left: 247px;
+  }
+
+  .footer-btm:after {
+    width: 111%;
+    top: 6px;
+    left: -100px;
+  }
+  .cmn-text-heading-para {
+    gap: 4px;
+  }
+  .popular-btm {
+    gap: 24px;
+  }
+  .navbar-logo {
+    width: 24.973%;
+}
+.btn-list-main {
+    width: 40.553%;
+}
+.header-top p, .header-top a , .header-top li ,.header-top .title-h4 {
+ font-size: 12px;
+}
+}
+@media screen and (max-width: 479px) {
+  h1,
+  .title-h1 {
+    font-size: 4.8rem;
+  }
+  h2.title-h2 {
+    font-size: 3.2rem;
+  }
+  .hand-img::before {
+    content: unset;
+  }
+  .hero-img-main {
+    width: 100%;
+  }
+  .footer-logo {
+    width: 55.566%;
+  }
+  .footer-top li {
+    font-size: 16px;
+    line-height: 1.25;
+  }
+  h2.small-h2 {
+    font-size: 2.8rem;
+  }
+  .cmn-text-content-main {
+    gap: 10px;
+  }
+  .offer-main .cmn-text-content-main {
+    padding: 12px 5px 5px 12px;
+  }
+  .hand-img::after {
+    content: unset;
+  }
+  .shop-toys-yeard {
+    width: 100%;
+  }
+  section.about-us-section {
+    padding: 40px 0px 40px;
+  }
+  .offer-img-btm.for-boys {
+    width: 76.14%;
+    margin-top: -61px;
+  }
+  .offer-img-btm.for-girls {
+    width: 68.373%;
+    margin-top: -30px;
+  }
+
+  .pad-both-one-eighty {
+    padding: 30px 0px;
+  }
+
+  .toys-main .arrival-box .arrival-img {
+    width: 82%;
+  }
+
+  .all-toys .arrival-box {
+    width: 100%;
+  }
+
+  .all-toys {
+    row-gap: 12px;
+  }
+
+  .get-in-touch-img {
+    width: 100%;
+  }
+
+  footer.footer-section {
+    padding: 50px 0px 0px 0px;
+  }
+
+  .footer-btm:after {
+    width: 132%;
+  }
+  .footer-top:after {
+    left: unset;
+    right: 0;
+    width: 43%;
+  }
+  ul.links {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .plane:before {
+    height: 169px;
+    width: 201px;
+
+}
+  .all-toys-btn {
+    padding: 7px 10px;
+  }
+  .btn-list-main {
+    width: 53.553%;
+}
+.btn-list-main {
+    width: 51.553%;
+    gap: 8px;
+}
+.header-top p, .header-top a , .header-top li ,.header-top .title-h4 {
+ font-size: 10px;
+}
+}
+@media screen and (max-width: 374px) {
+  .all-toys-btn {
+    padding: 8px 3px;
+  }
+}

@@ -1,0 +1,2137 @@
+/* =====================================================================
+   Shared Sub-Page Styles & Site-Wide Responsive Fixes
+   Follows the same structure, colors, fonts, and breakpoints as
+   style.css and css/media.css.
+   ===================================================================== */
+
+/* ---- 1. Base overflow, header stacking & background-size fixes ---- */
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+section,
+footer.footer-section {
+  overflow-x: clip;
+}
+
+.header-btm {
+  z-index: 50;
+}
+
+.header-btm:after {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: bottom center;
+  pointer-events: none;
+}
+
+.plane:after,
+.plane:before,
+.hand-img::after,
+.hand-img::before,
+.rocket:after,
+.footer-top:after,
+.footer-top::before,
+.footer-btm:before,
+.footer-btm:after,
+.cloud-img {
+  pointer-events: none;
+}
+
+.plane:after {
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.plane:before {
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.hand-img::after,
+.hand-img::before,
+.rocket:after,
+.footer-top:after,
+.footer-top::before,
+.footer-btm:before {
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.footer-btm:after {
+  background-repeat: repeat-x;
+  background-size: auto 8px;
+}
+
+/* Active nav link state */
+ul.nav-links a {
+  position: relative;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+ul.nav-links a.active {
+  color: var(--violet);
+  font-weight: 700;
+}
+
+ul.nav-links a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 3px;
+  border-radius: 99px;
+  background-color: var(--pink);
+}
+
+/* Better header spacing on all desktops */
+.navbar-logo {
+  flex-shrink: 0;
+  min-width: 118px;
+  max-width: 165px;
+  width: 11.5%;
+}
+
+.btn-list-main {
+  width: auto;
+  flex-shrink: 0;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+/* Keep top utility bar balanced without language dropdown */
+.header-top-main {
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+/* Uniform outline header icons matching actual site pages + hover label */
+.btn-list {
+  position: relative;
+}
+
+.btn-list a,
+.btn-list button {
+  color: var(--black);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-list a:hover,
+.btn-list button:hover,
+.btn-list a.active {
+  color: var(--violet);
+  background-color: var(--light-violet);
+}
+
+.btn-list:hover svg path,
+.btn-list button:hover svg path,
+.btn-list a:hover svg path {
+  fill: none;
+}
+
+.btn-list a::after,
+.btn-list button::after {
+  content: attr(data-label);
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) translateY(-4px);
+  background-color: var(--violet);
+  color: var(--white);
+  font-family: "Figtree", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 6px 10px;
+  border-radius: 8px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 120;
+}
+
+.btn-list a:hover::after,
+.btn-list a:focus-visible::after,
+.btn-list button:hover::after,
+.btn-list button:focus-visible::after {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.btn-list:last-child a::after,
+.btn-list:last-child button::after {
+  left: auto;
+  right: 0;
+  transform: translateY(-4px);
+}
+
+.btn-list:last-child a:hover::after,
+.btn-list:last-child a:focus-visible::after,
+.btn-list:last-child button:hover::after,
+.btn-list:last-child button:focus-visible::after {
+  transform: translateY(0);
+}
+
+/* Responsive age cards without cramped widths */
+.shop-toys-years-main {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+.shop-toys-yeard {
+  width: 100%;
+  min-width: 0;
+  gap: 18px;
+}
+
+.dhop-toys-years-img {
+  width: 100%;
+  max-width: 165px;
+  display: flex;
+  justify-content: center;
+}
+
+.dhop-toys-years-img img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Responsive card grids for Topics & Play Ideas */
+.all-toys,
+.info-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.info-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.info-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.all-toys .arrival-box {
+  width: 100%;
+  height: 100%;
+}
+
+.tab-content.active.all-toys {
+  display: grid !important;
+}
+
+/* Clean pill tabs */
+.popular-top {
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.popular-top-btn {
+  max-width: 100%;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.popular-top-btn::-webkit-scrollbar {
+  display: none;
+}
+
+.all-toys-btn a {
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+/* Remove overlap on offer cards */
+.offer-items-box {
+  overflow: hidden;
+  padding-right: 16px;
+}
+
+.offer-items-btm .offer-img-btm.for-boys,
+.offer-items-btm .offer-img-btm.for-girls {
+  margin-left: 0;
+  flex-shrink: 0;
+}
+
+.offer-items-top .offer-img {
+  margin-top: 0;
+  align-self: flex-end;
+  flex-shrink: 0;
+}
+
+.offer-items-box .cmn-text-content-main {
+  padding: 40px 24px 40px 44px;
+}
+
+/* Gallery cards uniform ratio */
+.insta-post-img {
+  aspect-ratio: 4 / 5;
+  padding-top: 0;
+}
+
+/* Footer polish */
+.footer-main {
+  position: relative;
+  z-index: 1;
+}
+
+.footer-logo {
+  max-width: 240px;
+  min-width: 150px;
+}
+
+.footer-top:before {
+  right: 0;
+  bottom: 30px;
+}
+
+.footer-btm:before {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.footer-btm:after {
+  left: 0;
+  width: 100%;
+}
+
+/* ---- 2. Inner Page Hero Banner ---- */
+.page-hero-section {
+  background-color: var(--violet);
+  position: relative;
+  padding: 72px 0px 110px;
+  color: var(--white);
+}
+
+.page-hero-section .plane:after {
+  top: -55px;
+  left: -10px;
+  width: 240px;
+  height: 190px;
+}
+
+.page-hero-section .plane:before {
+  left: auto;
+  right: 16px;
+  bottom: -60px;
+  width: 220px;
+  height: 185px;
+}
+
+.page-hero-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+  max-width: 820px;
+  margin: 0px auto;
+  position: relative;
+  z-index: 2;
+}
+
+.breadcrumb-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.breadcrumb-list a,
+.breadcrumb-list span {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--white);
+  opacity: 0.9;
+}
+
+.breadcrumb-list a:hover {
+  text-decoration: underline;
+  opacity: 1;
+}
+
+.page-hero-main .title-h1 {
+  color: var(--white);
+  font-size: 6.4rem;
+}
+
+.page-hero-main .title-h1 strong {
+  color: var(--white);
+}
+
+.page-hero-main p {
+  color: var(--white);
+  opacity: 0.95;
+  max-width: 680px;
+}
+
+.page-hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.btn-outline-white {
+  background-color: transparent;
+  border: 2px solid var(--white);
+  color: var(--white);
+}
+
+.btn-outline-white:hover {
+  background-color: var(--white);
+  border-color: var(--white);
+  color: var(--violet);
+}
+
+.btn-secondary-violet {
+  background-color: var(--violet);
+  border: 1px solid var(--violet);
+  color: var(--white);
+}
+
+.btn-secondary-violet:hover {
+  background-color: transparent;
+  border-color: var(--violet);
+  color: var(--violet);
+}
+
+/* ---- 3. Sub-page Sections ---- */
+.sub-section {
+  padding: 100px 0px;
+  position: relative;
+}
+
+.sub-section-light {
+  background-color: var(--light-violet);
+  padding: 140px 0px;
+  position: relative;
+}
+
+/* Keep all inner-page content above decorative cloud images */
+.sub-section > .container > *:not(.cloud-img),
+.sub-section-light .container > *:not(.cloud-img) {
+  position: relative;
+  z-index: 1;
+}
+
+.sub-section .shop-cloud-top {
+  top: -72px;
+  left: 0;
+}
+
+.sub-section-light > .cloud-img {
+  z-index: 0;
+}
+
+.sub-section-head {
+  text-align: center;
+  max-width: 760px;
+  margin: 0px auto 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.sub-section-head p {
+  color: #444444;
+  font-weight: 400;
+}
+
+/* Generic dashed card matching original arrival-box */
+.info-feature-card {
+  position: relative;
+  background-color: var(--white);
+  border-radius: 14px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 100%;
+  transition: transform 0.25s ease;
+}
+
+.info-feature-card:hover {
+  transform: translateY(-4px);
+}
+
+.info-feature-card .info-icon-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--light-violet);
+  color: var(--violet);
+  font-size: 26px;
+  flex-shrink: 0;
+}
+
+.info-feature-card.pastel-pink {
+  background-color: var(--light-pink);
+}
+
+.info-feature-card.pastel-green {
+  background-color: var(--green-shade);
+}
+
+.info-feature-card.pastel-teal {
+  background-color: var(--til-green);
+}
+
+.info-feature-card.pastel-violet {
+  background-color: var(--light-violet);
+}
+
+.info-feature-card p {
+  color: #3a3a3a;
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* Quick anchor bar (used on By Age & Guides) */
+.quick-jump-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 50px;
+  position: relative;
+  z-index: 1;
+}
+
+.quick-jump-link {
+  padding: 10px 22px;
+  border-radius: 999px;
+  background-color: var(--light-violet);
+  color: var(--violet);
+  font-weight: 600;
+  font-size: 16px;
+  border: 1px solid transparent;
+  transition: all 0.25s ease;
+}
+
+.quick-jump-link:hover {
+  background-color: var(--pink);
+  color: var(--white);
+}
+
+/* By Age alternating detail blocks */
+.age-detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  position: relative;
+  z-index: 1;
+}
+
+.age-detail-card {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 40px;
+  border-radius: 24px;
+  background-color: var(--light-violet);
+  scroll-margin-top: 100px;
+}
+
+.age-detail-card:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.age-detail-card.tint-pink {
+  background-color: var(--light-pink);
+}
+
+.age-detail-card.tint-green {
+  background-color: var(--green-shade);
+}
+
+.age-detail-card.tint-teal {
+  background-color: var(--til-green);
+}
+
+.age-detail-media {
+  width: 280px;
+  max-width: 100%;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.age-detail-media img {
+  width: 190px;
+  height: auto;
+  object-fit: contain;
+}
+
+.age-detail-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.info-bullet-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info-bullet-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #2c2c2c;
+  font-weight: 400;
+}
+
+.info-bullet-list li::before {
+  content: "★";
+  color: var(--violet);
+  flex-shrink: 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.activity-callout {
+  background-color: var(--white);
+  border-radius: 14px;
+  padding: 16px 20px;
+  border-left: 5px solid var(--pink);
+}
+
+.activity-callout strong {
+  display: block;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--violet);
+  margin-bottom: 4px;
+}
+
+.activity-callout p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333333;
+  font-weight: 400;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  position: relative;
+  z-index: 1;
+}
+
+.gallery-card {
+  position: relative;
+  background-color: var(--white);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform 0.25s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-4px);
+}
+
+.gallery-card-media {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: var(--light-violet);
+}
+
+.gallery-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gallery-card-body p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #444444;
+  font-weight: 400;
+}
+
+/* Stat / Highlight row */
+.info-stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.info-stat-box {
+  position: relative;
+  background-color: var(--white);
+  border-radius: 16px;
+  padding: 28px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.info-stat-box h3 {
+  font-size: 4rem;
+  color: var(--violet);
+  line-height: 1.1;
+}
+
+.info-stat-box p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #3a3a3a;
+}
+
+/* FAQ Accordion */
+.faq-list {
+  max-width: 900px;
+  margin: 0px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.faq-item {
+  background-color: var(--white);
+  border-radius: 16px;
+  border: 1px dashed rgba(24, 24, 24, 0.25);
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 20px 24px;
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  cursor: pointer;
+  font-family: "Quicksand", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--black);
+}
+
+.faq-question:hover {
+  color: var(--violet);
+}
+
+.faq-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--light-violet);
+  color: var(--violet);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1;
+  flex-shrink: 0;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.faq-item.is-open .faq-icon {
+  transform: rotate(45deg);
+  background-color: var(--pink);
+  color: var(--white);
+}
+
+.faq-answer {
+  display: none;
+  padding: 0px 24px 22px;
+}
+
+.faq-answer p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #444444;
+  font-weight: 400;
+}
+
+/* Contact / Feedback static form */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 48px;
+  align-items: start;
+  position: relative;
+  z-index: 1;
+}
+
+.static-form-card {
+  background-color: var(--white);
+  border-radius: 20px;
+  padding: 36px;
+  box-shadow: 0 12px 36px rgba(119, 84, 246, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-field label {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--black);
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border-radius: 12px;
+  border: 2px solid #e7e1fb;
+  background-color: var(--light-violet);
+  font-family: "Figtree", sans-serif;
+  font-size: 16px;
+  color: var(--black);
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: var(--violet);
+  background-color: var(--white);
+}
+
+.form-field textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.form-note {
+  font-size: 14px;
+  color: #555555;
+  font-weight: 400;
+}
+
+.form-success-msg {
+  display: none;
+  padding: 16px 20px;
+  border-radius: 14px;
+  background-color: var(--green-shade);
+  color: #0e6f48;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.form-success-msg.is-visible {
+  display: block;
+}
+
+.contact-info-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Bottom CTA Banner inside sub-pages */
+.sub-cta-box {
+  background-color: var(--light-pink);
+  border-radius: 24px;
+  padding: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+  position: relative;
+  z-index: 1;
+}
+
+.sub-cta-box .cmn-text-heading-para {
+  max-width: 650px;
+}
+
+.sub-cta-box .title-h2 strong {
+  color: var(--black);
+}
+
+/* =====================================================================
+   Responsive Breakpoints (matching css/media.css)
+   ===================================================================== */
+@media screen and (max-width: 1200px) {
+  ul.nav-links {
+    gap: 24px;
+  }
+
+  .navbar-main {
+    gap: 28px;
+  }
+
+  .nav-links-main {
+    gap: 24px;
+  }
+
+  .all-toys,
+  .info-grid-4 {
+    gap: 24px;
+  }
+
+  .shop-toys-years-main {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .page-hero-main .title-h1 {
+    font-size: 5.4rem;
+  }
+
+  .offer-items-box .cmn-text-content-main {
+    padding: 32px 16px 32px 32px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .navbar-logo {
+    position: relative;
+    z-index: 102;
+    width: auto;
+    max-width: 145px;
+  }
+
+  .btn-list-main {
+    position: relative;
+    z-index: 102;
+    margin-left: auto;
+    gap: 16px;
+  }
+
+  .hamburger {
+    position: relative;
+    z-index: 102;
+  }
+
+  .nav-links {
+    z-index: 100 !important;
+    padding: 110px 30px 40px !important;
+    gap: 28px !important;
+    box-shadow: 0 20px 50px rgba(24, 24, 24, 0.16);
+  }
+
+  ul.nav-links a {
+    font-size: 22px;
+  }
+
+  .shop-toys-years-main {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .all-toys,
+  .info-grid-4 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .info-grid-3,
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .info-stats-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .age-detail-card,
+  .age-detail-card:nth-child(even) {
+    flex-direction: column;
+    text-align: left;
+    gap: 28px;
+    padding: 32px;
+  }
+
+  .age-detail-media {
+    width: 100%;
+  }
+
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .sub-section {
+    padding: 72px 0px;
+  }
+
+  .sub-section-light {
+    padding: 110px 0px;
+  }
+
+  .page-hero-section {
+    padding: 58px 0px 92px;
+  }
+
+  .page-hero-main .title-h1 {
+    font-size: 4.8rem;
+  }
+
+  .sub-cta-box {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 36px;
+  }
+
+  .plane:after,
+  .plane:before {
+    opacity: 0.45;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .popular-top {
+    align-items: flex-start;
+  }
+
+  .popular-top-btn {
+    width: auto;
+    max-width: 100%;
+    gap: 6px;
+    justify-content: flex-start;
+  }
+
+  .all-toys-btn {
+    padding: 8px 16px;
+  }
+
+  .offer-items-box {
+    padding-right: 0;
+  }
+
+  .offer-items-btm {
+    flex-direction: column;
+  }
+
+  .offer-items-btm .offer-items-box {
+    width: 100%;
+  }
+
+  .plane:after,
+  .plane:before {
+    display: none;
+  }
+
+  .footer-top:after {
+    left: auto;
+    right: 20px;
+    bottom: 0;
+    width: 130px;
+    height: 110px;
+  }
+
+  .footer-btm:before {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .all-toys,
+  .info-grid-4,
+  .info-grid-3,
+  .info-grid-2,
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .shop-toys-years-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .offer-items-box {
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .offer-items-box .cmn-text-content-main {
+    padding: 28px 24px 10px;
+    width: 100%;
+  }
+
+  .offer-items-top .offer-img,
+  .offer-items-btm .offer-img-btm.for-boys,
+  .offer-items-btm .offer-img-btm.for-girls {
+    width: 72%;
+    max-width: 320px;
+    margin: 0px auto;
+    align-self: center;
+  }
+
+  .page-hero-section {
+    padding: 46px 0px 70px;
+  }
+
+  .page-hero-main .title-h1 {
+    font-size: 4rem;
+  }
+
+  .sub-section .shop-cloud-top {
+    top: -42px;
+  }
+
+  .sub-section {
+    padding: 52px 0px;
+  }
+
+  .sub-section-light {
+    padding: 76px 0px;
+  }
+
+  .sub-section-head {
+    margin-bottom: 32px;
+  }
+
+  .age-detail-card {
+    padding: 24px 20px;
+  }
+
+  .age-detail-media img {
+    width: 150px;
+  }
+
+  .static-form-card {
+    padding: 24px 20px;
+  }
+
+  .faq-question {
+    font-size: 1.8rem;
+    padding: 16px 18px;
+  }
+
+  .faq-answer {
+    padding: 0px 18px 18px;
+  }
+
+  .sub-cta-box {
+    padding: 28px 22px;
+    gap: 20px;
+  }
+
+  .footer-top {
+    padding-bottom: 40px;
+  }
+
+  .footer-top:after {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 560px) {
+  .all-toys,
+  .info-grid-4,
+  .info-grid-3,
+  .info-grid-2,
+  .gallery-grid,
+  .info-stats-row {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .shop-toys-years-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .header-top-main {
+    flex-direction: column;
+    gap: 4px;
+    padding: 10px 0;
+    text-align: center;
+  }
+
+  .navbar-main {
+    gap: 14px;
+  }
+
+  .navbar-logo {
+    min-width: 96px;
+    max-width: 120px;
+  }
+
+  .btn-list-main {
+    gap: 10px;
+  }
+
+  .btn-list {
+    width: 26px;
+    height: 26px;
+  }
+
+  .popular-top-btn {
+    width: 100%;
+    padding: 6px;
+    gap: 4px;
+    justify-content: space-between;
+  }
+
+  .all-toys-btn {
+    padding: 8px 10px;
+  }
+
+  .all-toys-btn a {
+    font-size: 13px;
+  }
+
+  .tab-indicator {
+    height: calc(100% - 12px);
+  }
+
+  .hero-banner-section {
+    padding: 28px 0px 56px;
+  }
+
+  .page-hero-main .title-h1 {
+    font-size: 3.4rem;
+  }
+
+  .sub-section .shop-cloud-top {
+    top: -28px;
+  }
+
+  .footer-btm {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 36px;
+  }
+}
+
+@media screen and (max-width: 390px) {
+  .shop-toys-years-main {
+    grid-template-columns: 1fr;
+  }
+
+  .all-toys-btn {
+    padding: 7px 8px;
+  }
+
+  .all-toys-btn a {
+    font-size: 12px;
+  }
+
+  .hero-content .title-h1 {
+    font-size: 3.8rem;
+  }
+}
+
+/* =====================================================================
+   4. Seamless Scalable SVG Clouds & Wide-Screen / Laptop / Mobile Polish
+   Replaces giant 1920px cloud PNGs so dividers stay identical and crisp
+   from 320px phones and 1280-1440px laptops up to 2560px+ wide screens.
+   ===================================================================== */
+:root {
+  --cloud-h: clamp(32px, 4.2vw, 68px);
+  --cloud-white: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='80' viewBox='0 0 720 80'%3E%3Cg fill='%23ffffff'%3E%3Crect x='0' y='64' width='720' height='16'/%3E%3Ccircle cx='0' cy='74' r='44'/%3E%3Ccircle cx='66' cy='72' r='36'/%3E%3Ccircle cx='134' cy='74' r='52'/%3E%3Ccircle cx='214' cy='72' r='40'/%3E%3Ccircle cx='286' cy='74' r='54'/%3E%3Ccircle cx='366' cy='72' r='38'/%3E%3Ccircle cx='434' cy='74' r='50'/%3E%3Ccircle cx='514' cy='72' r='42'/%3E%3Ccircle cx='584' cy='74' r='52'/%3E%3Ccircle cx='658' cy='72' r='38'/%3E%3Ccircle cx='720' cy='74' r='44'/%3E%3C/g%3E%3C/svg%3E");
+  --cloud-lilac: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='80' viewBox='0 0 720 80'%3E%3Cg fill='%23f6f3ff'%3E%3Crect x='0' y='64' width='720' height='16'/%3E%3Ccircle cx='0' cy='74' r='44'/%3E%3Ccircle cx='66' cy='72' r='36'/%3E%3Ccircle cx='134' cy='74' r='52'/%3E%3Ccircle cx='214' cy='72' r='40'/%3E%3Ccircle cx='286' cy='74' r='54'/%3E%3Ccircle cx='366' cy='72' r='38'/%3E%3Ccircle cx='434' cy='74' r='50'/%3E%3Ccircle cx='514' cy='72' r='42'/%3E%3Ccircle cx='584' cy='74' r='52'/%3E%3Ccircle cx='658' cy='72' r='38'/%3E%3Ccircle cx='720' cy='74' r='44'/%3E%3C/g%3E%3C/svg%3E");
+  --cloud-violet: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='80' viewBox='0 0 720 80'%3E%3Cg fill='%237754f6'%3E%3Crect x='0' y='64' width='720' height='16'/%3E%3Ccircle cx='0' cy='74' r='44'/%3E%3Ccircle cx='66' cy='72' r='36'/%3E%3Ccircle cx='134' cy='74' r='52'/%3E%3Ccircle cx='214' cy='72' r='40'/%3E%3Ccircle cx='286' cy='74' r='54'/%3E%3Ccircle cx='366' cy='72' r='38'/%3E%3Ccircle cx='434' cy='74' r='50'/%3E%3Ccircle cx='514' cy='72' r='42'/%3E%3Ccircle cx='584' cy='74' r='52'/%3E%3Ccircle cx='658' cy='72' r='38'/%3E%3Ccircle cx='720' cy='74' r='44'/%3E%3C/g%3E%3C/svg%3E");
+  --cloud-nav: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='18' viewBox='0 0 64 18'%3E%3Cg fill='%23ffffff'%3E%3Crect x='0' y='0' width='64' height='2'/%3E%3Ccircle cx='16' cy='1' r='16'/%3E%3Ccircle cx='48' cy='1' r='16'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Crisp repeating scalloped navbar cloud edge on every screen width */
+.header-btm {
+  background-color: var(--white);
+  padding: 14px 0px 18px;
+}
+
+.header-btm:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -16px;
+  width: 100%;
+  height: 18px;
+  background-color: transparent;
+  background-image: var(--cloud-nav);
+  background-repeat: repeat-x;
+  background-position: top center;
+  background-size: 64px 18px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* Replace oversized PNG dividers with sharp repeating SVG clouds */
+.cloud-img {
+  position: absolute;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: var(--cloud-h);
+  z-index: 0;
+  pointer-events: none;
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  background-position: bottom center;
+}
+
+/* White clouds rising from white section onto the violet hero above */
+.shop-cloud-top,
+.sub-section .shop-cloud-top {
+  top: calc(1px - var(--cloud-h));
+  left: 0;
+  background-color: transparent;
+  background-image: var(--cloud-white);
+  z-index: 2;
+}
+
+/* Lilac clouds at the top edge of light-violet sections */
+.about-cloud {
+  top: -1px;
+  left: 0;
+  background-color: var(--white);
+  background-image: var(--cloud-lilac);
+}
+
+/* White clouds rising from the bottom edge of light-violet sections */
+.about-cloud-tnm {
+  bottom: -1px;
+  top: auto;
+  left: 0;
+  background-color: transparent;
+  background-image: var(--cloud-white);
+}
+
+/* Violet clouds rising at the top edge of the footer */
+footer.footer-section .about-cloud {
+  top: -1px;
+  left: 0;
+  background-color: var(--white);
+  background-image: var(--cloud-violet);
+}
+
+/* Balanced container & section spacing across all screen sizes */
+.container {
+  max-width: 148rem;
+  width: 100%;
+  padding: 0px clamp(18px, 4vw, 50px);
+  margin: 0px auto;
+}
+
+.max-container {
+  max-width: 192rem;
+  width: 100%;
+  margin: 0px auto;
+}
+
+.hero-banner-section {
+  padding: clamp(44px, 4.5vw, 72px) 0px calc(var(--cloud-h) + clamp(36px, 4vw, 64px));
+  overflow-x: clip;
+}
+
+.hero-main {
+  gap: clamp(24px, 4vw, 64px);
+  position: relative;
+  z-index: 2;
+}
+
+.hero-img-main {
+  max-width: 680px;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.background-img {
+  right: 50%;
+  transform: translateX(50%);
+  width: 88%;
+}
+
+.page-hero-section {
+  padding: clamp(56px, 5vw, 84px) 0px calc(var(--cloud-h) + clamp(36px, 4vw, 64px));
+  overflow-x: clip;
+}
+
+section.shop-toys {
+  padding: clamp(48px, 5vw, 88px) 0px clamp(56px, 6vw, 100px);
+  overflow-x: clip;
+}
+
+section.about-us-section,
+section.offer-section,
+section.get-in-touch-section,
+.sub-section-light {
+  padding: calc(var(--cloud-h) + clamp(48px, 6vw, 96px)) 0px calc(var(--cloud-h) + clamp(48px, 6vw, 96px));
+  overflow-x: clip;
+}
+
+section.new-arrivals.pad-both-one-eighty,
+section.popular-kids-today.pad-both-one-eighty,
+section.instagram-post.pad-both-one-eighty {
+  padding: clamp(56px, 6vw, 110px) 0px;
+}
+
+.sub-section {
+  padding: clamp(48px, 5vw, 88px) 0px;
+  overflow-x: clip;
+}
+
+footer.footer-section {
+  padding: calc(var(--cloud-h) + clamp(52px, 5.5vw, 96px)) 0px 0px;
+  overflow-x: clip;
+}
+
+/* Keep hero, side, rocket, and footer doodles proportional & behind text */
+.plane .container,
+.hand-img .container {
+  position: relative;
+  z-index: 2;
+}
+
+.plane:after {
+  width: clamp(140px, 16vw, 250px);
+  height: clamp(112px, 13vw, 200px);
+  top: -36px;
+  left: 0;
+  z-index: 1;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.plane:before {
+  width: clamp(130px, 14vw, 230px);
+  height: clamp(112px, 12vw, 198px);
+  left: 16px;
+  bottom: calc(var(--cloud-h) - 10px);
+  z-index: 1;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.page-hero-section .plane:after {
+  width: clamp(120px, 13vw, 200px);
+  height: clamp(96px, 10vw, 160px);
+  top: -32px;
+  left: 0;
+}
+
+.page-hero-section .plane:before {
+  width: clamp(110px, 12vw, 185px);
+  height: clamp(92px, 10vw, 155px);
+  left: auto;
+  right: 12px;
+  bottom: -24px;
+}
+
+.hand-img::before {
+  width: clamp(90px, 9vw, 160px);
+  height: clamp(118px, 12vw, 210px);
+  top: 24px;
+  left: 0;
+  z-index: 0;
+}
+
+.hand-img::after {
+  width: clamp(96px, 10vw, 175px);
+  height: clamp(102px, 10.5vw, 186px);
+  bottom: 24px;
+  right: 0;
+  z-index: 0;
+}
+
+.rocket:after {
+  width: clamp(90px, 9vw, 148px);
+  height: clamp(84px, 8.5vw, 138px);
+  top: -54px;
+  right: 0;
+  z-index: 0;
+}
+
+.get-in-touch-main .cmn-text-img-main:after {
+  left: 44%;
+  transform: translateX(-50%);
+  top: -34px;
+  width: clamp(68px, 6.5vw, 104px);
+  height: clamp(68px, 6.5vw, 104px);
+  background-repeat: no-repeat;
+  background-size: contain;
+  z-index: 0;
+}
+
+.cmn-text-img-main {
+  gap: clamp(28px, 5vw, 76px);
+}
+
+.about-img,
+.get-in-touch-img {
+  max-width: 580px;
+}
+
+.footer-top {
+  padding-bottom: clamp(56px, 6.5vw, 104px);
+  gap: clamp(28px, 4vw, 56px);
+}
+
+.footer-top:after {
+  left: 28%;
+  bottom: -10px;
+  width: clamp(100px, 10vw, 168px);
+  height: clamp(82px, 8.2vw, 138px);
+  z-index: 0;
+}
+
+.footer-top::before {
+  right: 0;
+  bottom: 28px;
+  width: clamp(90px, 8.5vw, 150px);
+  height: clamp(48px, 4.6vw, 82px);
+  z-index: 0;
+}
+
+.footer-top > * {
+  position: relative;
+  z-index: 1;
+}
+
+.footer-btm {
+  padding-top: 24px;
+  padding-bottom: clamp(32px, 5vw, 68px);
+  gap: 16px;
+}
+
+.footer-btm:before {
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  width: clamp(220px, 22vw, 380px);
+  height: clamp(76px, 7.6vw, 132px);
+  z-index: 0;
+}
+
+.footer-btm > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Hide side floating doodles gracefully before they ever touch text */
+@media screen and (max-width: 1180px) {
+  .hand-img::before,
+  .hand-img::after,
+  .rocket:after,
+  .get-in-touch-main .cmn-text-img-main:after,
+  .footer-top:after,
+  .footer-top::before,
+  .footer-btm:before {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .hero-main {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-content {
+    align-items: center;
+  }
+
+  .hero-btn {
+    justify-content: center;
+  }
+
+  .hero-img-main {
+    width: min(100%, 480px);
+  }
+}
+
+/* =====================================================================
+   5. Fluid Responsive Typography, Spacing & Mobile-Friendly System
+   Scales smoothly across 320px phones, tablets, 1280-1440px laptops,
+   1920px desktops, and 2560px+ wide screens without harsh jumps.
+   ===================================================================== */
+:root {
+  --space-page-x: clamp(16px, 3.8vw, 48px);
+  --space-section: clamp(40px, 5.5vw, 96px);
+  --space-gap-lg: clamp(22px, 3.5vw, 52px);
+  --space-gap-md: clamp(14px, 2.2vw, 32px);
+  --space-card: clamp(16px, 1.8vw, 24px);
+}
+
+/* Smooth container padding across all widths */
+.container {
+  max-width: 1440px;
+  padding-left: var(--space-page-x);
+  padding-right: var(--space-page-x);
+}
+
+/* Fluid Typography — matches/beats media.css specificity everywhere */
+h1,
+.title-h1,
+h1.title-h1,
+.hero-content .title-h1 {
+  font-size: clamp(30px, 4.9vw, 70px);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+}
+
+.page-hero-main h1.title-h1,
+.page-hero-main .title-h1 {
+  font-size: clamp(28px, 4.2vw, 58px);
+  line-height: 1.15;
+}
+
+h2,
+.title-h2,
+h2.title-h2 {
+  font-size: clamp(25px, 3.6vw, 52px);
+  line-height: 1.2;
+}
+
+.small-h2,
+h2.small-h2 {
+  font-size: clamp(22px, 3vw, 42px);
+  line-height: 1.22;
+}
+
+.big-h3,
+h3.big-h3 {
+  font-size: clamp(22px, 2.6vw, 36px);
+  line-height: 1.2;
+}
+
+.big-h4,
+h4.big-h4 {
+  font-size: clamp(16px, 1.8vw, 26px);
+  line-height: 1.25;
+}
+
+h3,
+.title-h3,
+h3.title-h3 {
+  font-size: clamp(17px, 1.45vw, 22px);
+  line-height: 1.28;
+}
+
+h4.title-h4,
+.title-h4 {
+  font-size: clamp(16px, 1.25vw, 20px);
+  line-height: 1.3;
+}
+
+body,
+p,
+li,
+a {
+  font-size: clamp(14px, 1.05vw, 17px);
+  line-height: 1.6;
+}
+
+.header-top p,
+.header-top a,
+.header-top li {
+  font-size: clamp(12px, 0.9vw, 15px);
+  line-height: 1.35;
+}
+
+.btn,
+a.btn,
+button.btn {
+  font-size: clamp(14px, 1vw, 17px);
+  padding: clamp(10px, 0.9vw, 14px) clamp(18px, 1.8vw, 28px);
+  min-height: 44px;
+  gap: 8px;
+}
+
+/* Smooth fluid spacing tokens */
+.gap-sixty {
+  gap: var(--space-gap-lg);
+}
+
+.gap-eighty {
+  gap: clamp(28px, 4.5vw, 68px);
+}
+
+.pad-both-one-eighty {
+  padding: var(--space-section) 0px;
+}
+
+.cmn-text-content-main {
+  gap: clamp(14px, 2vw, 28px);
+}
+
+.cmn-text-heading-para {
+  gap: clamp(8px, 1.2vw, 16px);
+}
+
+.cmn-text-para {
+  gap: clamp(6px, 0.9vw, 12px);
+}
+
+.hero-content {
+  gap: clamp(16px, 2.2vw, 32px);
+}
+
+/* Cards scale padding, radius & text smoothly */
+.arrival-box,
+.all-toys .arrival-box {
+  padding: var(--space-card);
+  gap: clamp(12px, 1.4vw, 18px);
+  width: 100%;
+}
+
+.info-feature-card {
+  padding: clamp(20px, 2.2vw, 28px);
+  gap: clamp(10px, 1.2vw, 14px);
+}
+
+.info-stat-box {
+  padding: clamp(20px, 2.2vw, 28px) clamp(14px, 1.5vw, 20px);
+}
+
+.info-stat-box h3 {
+  font-size: clamp(28px, 3vw, 40px);
+}
+
+.info-card-badge {
+  font-size: clamp(11.5px, 0.85vw, 13px);
+  padding: 4px 11px;
+}
+
+.info-card-desc {
+  font-size: clamp(13.5px, 0.95vw, 15px);
+}
+
+.info-card-link {
+  font-size: clamp(13.5px, 0.95vw, 15px);
+}
+
+.age-caption {
+  font-size: clamp(12px, 0.9vw, 14px);
+}
+
+/* Carousel header stays neat and aligned on every phone */
+.new-arrival-heading-btn {
+  align-items: center;
+  gap: 14px;
+}
+
+.new-arrival-btn {
+  gap: clamp(8px, 1.2vw, 18px);
+  flex-shrink: 0;
+}
+
+.arrival-btn {
+  width: clamp(38px, 4.2vw, 60px) !important;
+  height: clamp(38px, 4.2vw, 60px) !important;
+}
+
+.arrival-btn svg {
+  width: clamp(16px, 1.6vw, 24px) !important;
+  height: auto !important;
+}
+
+/* Balanced Offer / Guide cards across laptops, tablets, and phones */
+.offer-items-box {
+  min-height: clamp(240px, 26vw, 410px);
+  align-items: stretch;
+  gap: clamp(16px, 2.5vw, 36px);
+}
+
+.offer-items-box .cmn-text-content-main {
+  padding: clamp(22px, 3vw, 44px);
+  justify-content: center;
+  align-self: stretch;
+}
+
+.offer-items-top .offer-img {
+  width: clamp(200px, 40%, 460px);
+  align-self: flex-end;
+  padding-right: clamp(8px, 1.5vw, 24px);
+}
+
+.offer-items-btm .offer-img-btm.for-boys,
+.offer-items-btm .offer-img-btm.for-girls {
+  width: clamp(160px, 44%, 285px);
+  align-self: flex-end;
+  margin-left: 0;
+}
+
+.all-0ffer-main,
+.offer-items-btm {
+  gap: clamp(16px, 2vw, 28px);
+}
+
+/* Responsive grids for content sections */
+.all-toys,
+.info-grid-4 {
+  gap: clamp(16px, 2vw, 30px);
+}
+
+.info-grid-3,
+.info-grid-2,
+.gallery-grid {
+  gap: clamp(16px, 2vw, 28px);
+}
+
+/* Clean, modern CSS Grid Footer across wide screen, laptop & mobile */
+.footer-top {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.15fr) minmax(0, 1.85fr);
+  align-items: start;
+  gap: clamp(28px, 4vw, 64px);
+  padding-bottom: clamp(40px, 5vw, 84px);
+}
+
+.footer-left,
+.footer-right,
+.company-customer-useful,
+.company-customer {
+  width: 100%;
+}
+
+.footer-right {
+  display: block;
+}
+
+.company-customer-useful {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 48px);
+}
+
+.company-customer {
+  display: contents;
+}
+
+.footer-main a,
+.footer-main p,
+.privacy-terms button {
+  font-size: clamp(14px, 0.98vw, 16px);
+  line-height: 1.55;
+}
+
+.footer-logo {
+  width: clamp(145px, 15vw, 220px);
+  min-width: 0;
+  max-width: 220px;
+}
+
+.footer-btm {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  padding-top: 20px;
+  padding-bottom: clamp(26px, 4vw, 56px);
+}
+
+.footer-btm p {
+  font-size: clamp(13px, 0.92vw, 15px);
+}
+
+/* Modals feel comfortable on both desktop and small phones */
+.info-modal {
+  padding: clamp(12px, 3vw, 24px);
+}
+
+.info-modal-dialog {
+  padding: clamp(20px, 3.5vw, 34px);
+  border-radius: clamp(16px, 2.5vw, 24px);
+  max-height: 90dvh;
+}
+
+.info-modal-title {
+  font-size: clamp(20px, 2.6vw, 28px);
+}
+
+.info-modal-body p,
+.info-modal-points li,
+.info-modal-tip span {
+  font-size: clamp(14px, 1.05vw, 16px);
+}
+
+/* Mobile & Tablet refinements */
+@media screen and (max-width: 1024px) {
+  .about-img,
+  .get-in-touch-img {
+    width: min(100%, 460px);
+    max-width: 460px;
+    margin: 0px auto;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .company-customer-useful {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .offer-items-box {
+    min-height: 0;
+  }
+
+  .nav-links {
+    gap: clamp(18px, 3.5vh, 28px) !important;
+    padding: 96px 24px 36px !important;
+  }
+
+  ul.nav-links a {
+    font-size: clamp(18px, 4.5vw, 22px);
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .hero-img-main {
+    width: min(100%, 380px);
+  }
+
+  .about-img,
+  .get-in-touch-img {
+    width: min(100%, 360px);
+  }
+
+  .offer-items-box {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .offer-items-box .cmn-text-content-main {
+    padding: 22px 20px 8px;
+  }
+
+  .offer-items-top .offer-img,
+  .offer-items-btm .offer-img-btm.for-boys,
+  .offer-items-btm .offer-img-btm.for-girls {
+    width: min(74%, 270px);
+    padding-right: 0;
+    margin: 0px auto;
+  }
+
+  .age-detail-card {
+    padding: clamp(18px, 4.5vw, 26px);
+    gap: 20px;
+  }
+
+  .age-detail-media img {
+    width: clamp(110px, 34vw, 150px);
+  }
+
+  .quick-jump-bar {
+    gap: 8px;
+    margin-bottom: 28px;
+  }
+
+  .quick-jump-link {
+    padding: 8px 14px;
+    font-size: 13.5px;
+  }
+
+  .toys-main .arrival-box .arrival-img {
+    width: min(100%, 240px);
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .header-top-main {
+    gap: 3px 12px;
+    padding: 8px 0px;
+  }
+
+  .header-btm {
+    padding: 10px 0px 14px;
+  }
+
+  .navbar-main {
+    gap: 10px;
+  }
+
+  .navbar-logo {
+    min-width: 88px;
+    max-width: 112px;
+  }
+
+  .nav-links-main {
+    gap: 10px;
+  }
+
+  .btn-list-main {
+    gap: 6px;
+  }
+
+  .btn-list,
+  .btn-list a,
+  .btn-list button {
+    width: 30px;
+    height: 30px;
+  }
+
+  .btn-list svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  /* Compact 2-column age cards on phones, centering odd 5th card */
+  .shop-toys-years-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .shop-toys-yeard {
+    gap: 10px;
+  }
+
+  .dhop-toys-years-img {
+    max-width: 108px;
+  }
+
+  .shop-toys-yeard:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    max-width: 220px;
+    justify-self: center;
+  }
+
+  /* Tabs fit comfortably even on 320px-375px phones */
+  .popular-top-btn {
+    width: 100%;
+    padding: 5px;
+    gap: 2px;
+    justify-content: space-between;
+  }
+
+  .all-toys-btn {
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: center;
+    padding: 8px 6px;
+  }
+
+  .all-toys-btn a {
+    font-size: clamp(11.5px, 3vw, 13.5px);
+  }
+
+  .company-customer-useful {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+  }
+
+  .footer-btm {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .faq-question {
+    font-size: clamp(15px, 4.2vw, 18px);
+    padding: 14px 16px;
+  }
+
+  .faq-answer {
+    padding: 0px 16px 16px;
+  }
+
+  .static-form-card {
+    padding: 20px 16px;
+  }
+
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    font-size: 15px;
+    padding: 11px 14px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .company-customer-useful {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .all-toys-btn {
+    padding: 7px 4px;
+  }
+
+  .all-toys-btn a {
+    font-size: 11px;
+  }
+
+  .shop-toys-years-main {
+    gap: 10px;
+  }
+
+  .dhop-toys-years-img {
+    max-width: 90px;
+  }
+}
+
+@media screen and (max-width: 340px) {
+  .shop-toys-years-main {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-toys-yeard:last-child:nth-child(odd) {
+    max-width: none;
+  }
+}
+
+

@@ -1,0 +1,457 @@
+/* Static Informational Kids Website Enhancements
+   Preserves the original colors, fonts, clouds, borders, and layout. */
+
+:root {
+  --black: #181818;
+}
+
+/* Smooth clickable card affordance */
+.shop-toys-yeard,
+.arrival-box {
+  cursor: pointer;
+  transition: transform 0.28s ease;
+}
+
+.shop-toys-yeard:hover {
+  transform: translateY(-6px);
+}
+
+.arrival-box:hover {
+  transform: translateY(-5px);
+}
+
+.shop-toys-yeard:focus-visible,
+.arrival-box:focus-visible,
+.info-btn-link:focus-visible,
+.footer-modal-link:focus-visible,
+.info-close-btn:focus-visible {
+  outline: 3px solid var(--pink);
+  outline-offset: 4px;
+  border-radius: 14px;
+}
+
+/* Keep card text left-aligned and balanced without prices/reviews */
+.text-star-rs {
+  width: 100%;
+  flex: 1;
+  justify-content: space-between;
+}
+
+.arrival-box .arrival-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1 / 1;
+}
+
+.arrival-box .arrival-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.info-card-badge {
+  display: inline-flex;
+  align-items: center;
+  width: max-content;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background-color: var(--light-violet);
+  color: var(--violet);
+  font-family: "Figtree", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.info-card-desc {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #444444;
+  font-weight: 400;
+}
+
+.info-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 4px;
+}
+
+.info-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--violet);
+  transition: color 0.25s ease;
+}
+
+.arrival-box:hover .info-card-link {
+  color: var(--pink);
+}
+
+/* Age card subtitle */
+.age-caption {
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 1.35;
+  font-weight: 500;
+  color: #555555;
+}
+
+/* Keep navbar utility buttons styled cleanly as button or link */
+.btn-list button {
+  background: transparent;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.btn-list button,
+.btn-list a {
+  color: var(--black);
+  transition: color 0.25s ease;
+}
+
+.btn-list button:hover,
+.btn-list a:hover,
+.btn-list a.active {
+  color: var(--violet);
+}
+
+/* Footer interactive links */
+.privacy-terms button,
+.footer-modal-link {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-family: "Figtree", sans-serif;
+  font-size: 16px;
+  line-height: 1.611;
+  font-weight: 300;
+  color: var(--white);
+  opacity: 0.8;
+  text-align: left;
+}
+
+.privacy-terms button:hover,
+.footer-modal-link:hover {
+  opacity: 1;
+}
+
+/* Offer-box button spacing and mobile readability */
+.offer-items-box .cmn-text-content-main {
+  padding-bottom: 30px;
+}
+
+.offer-img-btm.for-boys img,
+.offer-img-btm.for-girls img,
+.offer-img img {
+  object-fit: contain;
+}
+
+/* Ensure header logo & footer logo stay crisp and proportional */
+.navbar-logo img,
+.footer-logo img {
+  object-fit: contain;
+}
+
+/* Accessible Kid-Friendly Info Modal */
+.info-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.info-modal.is-open {
+  display: flex;
+}
+
+.info-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(24, 24, 24, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+.info-modal-dialog {
+  position: relative;
+  z-index: 1;
+  width: min(640px, 100%);
+  max-height: 88vh;
+  overflow-y: auto;
+  background: var(--white);
+  border-radius: 24px;
+  padding: 36px;
+  box-shadow: 0 24px 60px rgba(24, 24, 24, 0.25);
+  animation: infoModalPop 0.25s ease;
+}
+
+@keyframes infoModalPop {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.info-close-btn {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #e5e0f8;
+  background: var(--light-violet);
+  color: var(--violet);
+  font-size: 24px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.info-close-btn:hover {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--white);
+}
+
+.info-modal-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-right: 40px;
+  margin-bottom: 20px;
+}
+
+.info-modal-thumb {
+  width: 96px;
+  height: 96px;
+  flex-shrink: 0;
+  border-radius: 18px;
+  background: var(--light-violet);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.info-modal-thumb img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.info-modal-kicker {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--light-pink);
+  color: #b8326d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.info-modal-title {
+  font-family: "Quicksand", sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--black);
+}
+
+.info-modal-body p {
+  font-size: 17px;
+  line-height: 1.65;
+  color: #333333;
+  font-weight: 400;
+  margin-bottom: 18px;
+}
+
+.info-modal-points {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.info-modal-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #2b2b2b;
+  font-weight: 400;
+  background: var(--light-violet);
+  padding: 12px 16px;
+  border-radius: 12px;
+}
+
+.info-modal-points li::before {
+  content: "★";
+  color: var(--violet);
+  font-size: 15px;
+  line-height: 1.5;
+  flex-shrink: 0;
+}
+
+.info-modal-tip {
+  background: var(--green-shade);
+  border-radius: 14px;
+  padding: 14px 18px;
+  margin-bottom: 22px;
+}
+
+.info-modal-tip strong {
+  display: block;
+  color: #0e6f48;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+
+.info-modal-tip span {
+  color: #1f3b2e;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Search Modal */
+.search-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 2px solid #e4dcfb;
+  border-radius: 999px;
+  padding: 10px 18px;
+  margin: 12px 0 18px;
+  background: var(--light-violet);
+}
+
+.search-input-wrap:focus-within {
+  border-color: var(--violet);
+}
+
+.search-input-wrap input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-family: "Figtree", sans-serif;
+  font-size: 17px;
+  color: var(--black);
+}
+
+.search-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 46vh;
+  overflow-y: auto;
+}
+
+.search-result-item {
+  width: 100%;
+  text-align: left;
+  border: 1px solid #ede8fc;
+  background: var(--white);
+  border-radius: 14px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.search-result-item:hover {
+  border-color: var(--violet);
+  background: var(--light-violet);
+}
+
+.search-result-item img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.search-result-meta h4 {
+  font-family: "Quicksand", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 2px;
+}
+
+.search-result-meta p {
+  font-size: 14px;
+  color: #555555;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.search-empty {
+  padding: 20px;
+  text-align: center;
+  color: #666666;
+  font-size: 16px;
+}
+
+@media screen and (max-width: 767px) {
+  .info-modal-dialog {
+    padding: 26px 20px;
+  }
+
+  .info-modal-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .info-modal-thumb {
+    width: 76px;
+    height: 76px;
+  }
+
+  .info-modal-title {
+    font-size: 2.4rem;
+  }
+
+  .age-caption {
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .privacy-terms button {
+    font-size: 14px;
+  }
+
+  .header-top-main {
+    flex-wrap: wrap;
+    padding: 10px 0;
+  }
+}
